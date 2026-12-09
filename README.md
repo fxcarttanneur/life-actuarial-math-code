@@ -68,7 +68,7 @@ The code is provided so that readers can reproduce the examples and develop thei
 
 ## The series
 
-**Practical Introduction to Actuarial Mathematics with Python** is a series of hands-on guides to the mathematics behind insurance, written for students, exam candidates and early-career actuaries. Each book develops the methods step by step, with worked examples and Python code that reproduces every figure. Free notebooks run in your web browser, with nothing to install. *Life Actuarial Mathematics* covers interest, mortality, annuities, premiums and reserves. Its companion, *Non-Life Insurance Actuarial Mathematics*, covers claims, reserving, pricing and reinsurance.
+**Practical Introduction to Actuarial Mathematics with Python** is a series of hands-on guides to the mathematics behind insurance, written for students, exam candidates and early-career actuaries. Each book develops the methods step by step, with worked examples and Python code that reproduces every figure. Free notebooks run in your web browser, with nothing to install. *Life Actuarial Mathematics* covers interest, mortality, annuities, premiums and reserves. Its companion, *Non-Life Actuarial Mathematics*, covers claims, reserving, pricing and reinsurance.
 
 ## About the author
 
