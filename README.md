@@ -1,6 +1,6 @@
 # Practical Introduction to Life Actuarial Mathematics
 
-### Interest, Mortality, Annuities, Insurance and Reserves — with Python
+### Interest, Mortality, Annuities, Insurance and Reserves with Python
 
 **Companion repository for the book**
 
