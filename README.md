@@ -6,11 +6,13 @@
 
 [**Get the book on Amazon**](https://www.amazon.com/dp/B0HRKQ1HJD)
 
+📄 **[Formula quick reference](QUICK_REFERENCE.md)** ([PDF](QUICK_REFERENCE.pdf)): twelve key interest, mortality, annuity, insurance, premium and reserve formulas, each with a Python snippet that checks it.
+
 This repository provides the Python code, Jupyter notebooks and accompanying resources for *Practical Introduction to Life Actuarial Mathematics* by F.-X. Cart-Tanneur.
 
 The purpose of the book and its companion resources is to connect the mathematical foundations of life actuarial science with practical applications. Each topic is introduced intuitively, developed mathematically and illustrated through worked examples that can be reproduced, explored and modified using Python.
 
-The repository is designed to support independent study, university coursework and practical exploration of life actuarial mathematics.
+The repository is designed to support independent study, university coursework, examination preparation and practical exploration of life actuarial mathematics. It covers the life contingencies material of SOA FAM (long-term) and ALTAM and of IFoA CM1: commutation functions, life tables, life annuities, life insurance, joint-life and last-survivor benefits, premiums and policy reserves.
 
 ---
 
@@ -25,7 +27,7 @@ Topics include:
 - **Life insurance:** whole life and endowment insurance, with actuarial commutation functions.
 - **Annuities and pensions:** pure endowments, term annuities, joint-life and survivor pensions.
 - **Premium calculations:** net premiums and commercial tariffs incorporating acquisition, management and collection expenses.
-- **Actuarial reserves:** prospective and retrospective reserves, savings and risk premiums, and Zillmerised reserves.
+- **Actuarial reserves:** prospective and retrospective reserves, savings and risk premiums, and Zillmerized reserves.
 - **Policy applications:** surrenders, paid-up policies, policy loans and borrower's insurance.
 
 ## Python and Jupyter resources
