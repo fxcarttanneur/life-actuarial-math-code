@@ -4,6 +4,8 @@
 
 **Companion repository for the book**
 
+**[Run the notebooks in your browser](https://fxcarttanneur.github.io/life-actuarial-math-code)**: free, no installation, no account.
+
 [**Get the book on Amazon**](https://www.amazon.com/dp/B0HRKQ1HJD)
 
 📄 **[Formula quick reference](QUICK_REFERENCE.md)** ([PDF](QUICK_REFERENCE.pdf)): twelve key interest, mortality, annuity, insurance, premium and reserve formulas, each with a Python snippet that checks it.
@@ -58,15 +60,21 @@ A background in mathematics and basic familiarity with Python will be helpful.
 
 ## How to use this repository
 
-The repository is intended to be used alongside the book.
+1. **Run in your browser, nothing to install.** Open **https://fxcarttanneur.github.io/life-actuarial-math-code**: the *Start Here* notebook links to all the others. Your changes stay in your browser only.
+2. **Download.** Use *Code > Download ZIP* on this page.
+3. **Clone.** `git clone https://github.com/fxcarttanneur/life-actuarial-math-code.git`
 
-1. Browse the available Python code, Jupyter notebooks and datasets.
-2. Download or clone the repository.
-3. Open the notebooks in a Jupyter environment.
-4. Run the examples and explore the calculations.
-5. Modify the assumptions and parameters to investigate alternative scenarios.
+| Book chapters | Notebook | Module |
+|---|---|---|
+| 1 | [Financial Mathematics](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=01_Financial_Mathematics.ipynb) | [`finmath.py`](src/finmath.py) |
+| 2 | [Mortality](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=02_Mortality.ipynb) | [`mortality.py`](src/mortality.py) |
+| 3 and 4 | [Annuities and Insurances](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=03_Annuities_and_Insurances.ipynb) | [`lifecon.py`](src/lifecon.py) |
+| 5 and 6 | [Multiple Lives](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=04_Multiple_Lives.ipynb) | [`multilife.py`](src/multilife.py) |
+| 7 | [Pricing](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=05_Pricing.ipynb) | [`pricing.py`](src/pricing.py) |
+| 8 and 9 | [Reserves and Alterations](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=06_Reserves_and_Alterations.ipynb) | [`reserves.py`](src/reserves.py) |
+| 10 | [Toolbox](https://fxcarttanneur.github.io/life-actuarial-math-code/lab/index.html?path=07_Toolbox.ipynb) | [`toolbox.py`](src/toolbox.py) |
 
-The code is provided so that readers can reproduce the examples and develop their own understanding through experimentation.
+The mortality tables in `data/` are illustrative. They are not the SOA Standard Ultimate Life Table or AM92.
 
 ## The series
 
@@ -89,6 +97,10 @@ His objective in writing this book is to provide students and young professional
 💻 **Code and notebooks:** [Life Actuarial Mathematics – GitHub](https://github.com/fxcarttanneur/life-actuarial-math-code)
 
 📘 **Companion book:** [Practical Introduction to Non-Life Actuarial Mathematics – Amazon](https://www.amazon.com/dp/B0HVFQHHZG)
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The text of the book is copyright F.-X. Cart-Tanneur, all rights reserved.
 
 ---
 

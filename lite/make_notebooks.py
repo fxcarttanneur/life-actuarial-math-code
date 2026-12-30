@@ -21,10 +21,27 @@ CONTENT = LITE / "content"
 
 KERNEL = {"name": "python", "display_name": "Python (Pyodide)", "language": "python"}
 
-SETUP = """import sys
-if "src" not in sys.path: sys.path.insert(0, "src")
+SETUP = """import os, sys
 import numpy as np
-import pandas as pd"""
+import pandas as pd
+for _p in ("src", "/drive/src"):
+    if os.path.isfile(os.path.join(_p, "lifecon.py")):
+        sys.path.insert(0, os.path.abspath(_p))
+        break
+else:
+    if sys.platform != "emscripten":
+        raise FileNotFoundError("src folder not found; working folder is " + os.getcwd())
+    # Some browsers (private windows, in-app browsers) hide the site's folders: download them
+    import json
+    from pyodide.http import open_url
+    _site = "https://fxcarttanneur.github.io/life-actuarial-math-code/"
+    for _d in ("src", "data", "tests"):
+        os.makedirs(_d, exist_ok=True)
+        for _f in json.load(open_url(_site + "api/contents/" + _d + "/all.json"))["content"]:
+            if _f["type"] != "directory":
+                with open(_f["path"], "w", encoding="utf-8") as _out:
+                    _out.write(open_url(_site + "files/" + _f["path"]).read())
+    sys.path.insert(0, os.path.abspath("src"))"""
 
 BOOK = "*Practical Introduction to Life Actuarial Mathematics*"
 
@@ -482,6 +499,7 @@ NB08 = [
     md("# Run the test suite\n\nRuns every automated test of the companion code in your browser. "
        "The first cell downloads `pytest`."),
     code("%pip install pytest"),
+    code(SETUP),
     code("""
 import numpy, pandas
 import pytest
